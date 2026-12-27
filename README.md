@@ -1,5 +1,7 @@
 # Interactive Data Analytics Dashboard
 
+**[Live Demo → data-analytics-dashboard52k.streamlit.app](https://data-analytics-dashboard52k.streamlit.app)**
+
 An interactive, end-to-end **Data Analytics & Quality Dashboard** built with **Python**, **Pandas**, **Plotly**, and **Streamlit**. Upload any CSV or Excel file to automatically audit data quality, clean missing values, detect statistical outliers using the IQR method, explore interactive visualizations, and export reports.
 
 ## Features
