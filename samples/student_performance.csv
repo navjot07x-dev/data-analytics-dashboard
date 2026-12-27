@@ -1,0 +1,33 @@
+Student_ID,Name,Semester,Stream,Study_Hours_Week,Attendance_Pct,Absences,Exam_Score,Assignment_Score,City
+S001,Aarav Sharma,Sem 1,BCA,18,92,2,84,88,Amritsar
+S002,Diya Patel,Sem 1,BCA,22,96,1,91,94,Ludhiana
+S003,Rohan Verma,Sem 2,BCA,10,72,9,58,62,Jalandhar
+S004,Sneha Gupta,Sem 2,BCA,25,98,0,95,96,Chandigarh
+S005,Kabir Singh,Sem 3,BCA,14,81,6,71,74,Amritsar
+S006,Ananya Rao,Sem 3,BCA,20,90,3,86,89,Patiala
+S007,Vikram Nair,Sem 4,BCA,8,65,12,49,55,Ludhiana
+S008,Meera Joshi,Sem 4,BCA,24,95,1,93,92,Chandigarh
+S009,Arjun Mehta,Sem 1,BSc IT,12,78,7,66,70,Jalandhar
+S010,Priya Gill,Sem 2,BSc IT,19,88,4,82,85,Amritsar
+S011,Karan Malhotra,Sem 3,BSc IT,16,84,5,77,79,Ludhiana
+S012,Nisha Kaur,Sem 4,BSc IT,21,93,2,88,91,Patiala
+S013,Siddharth Das,Sem 1,BCA,6,58,15,42,48,Chandigarh
+S014,Ishita Bose,Sem 2,BCA,23,97,1,92,95,Amritsar
+S015,Rahul Kumar,Sem 3,BCA,,80,6,70,73,Jalandhar
+S016,Tanvi Kapoor,Sem 4,BCA,17,86,4,79,,Ludhiana
+S017,Devansh Iyer,Sem 1,BSc IT,15,82,5,74,76,Patiala
+S018,Simran Sethi,Sem 2,BSc IT,26,99,0,97,98,Chandigarh
+S019,Aditya Rao,Sem 3,BCA,11,74,8,61,65,Amritsar
+S020,Riya Bansal,Sem 4,BCA,19,91,3,85,87,
+S021,Harshdeep Singh,Sem 1,BCA,48,94,2,96,95,Amritsar
+S022,Pooja Sharma,Sem 2,BCA,9,68,11,53,58,Ludhiana
+S023,Manav Arora,Sem 3,BSc IT,13,79,6,68,72,Jalandhar
+S024,Kritika Jain,Sem 4,BSc IT,20,92,2,87,90,Chandigarh
+S025,Nikhil Tiwari,Sem 1,BCA,3,45,22,28,35,Patiala
+S026,Aisha Khan,Sem 2,BCA,18,89,3,83,84,Amritsar
+S027,Yash Rajput,Sem 3,BCA,15,83,5,75,78,Ludhiana
+S028,Shreya Menon,Sem 4,BCA,22,95,1,90,93,Chandigarh
+S029,Gaurav Chawla,Sem 1,BSc IT,14,80,6,69,71,Jalandhar
+S030,Kavya Bhatia,Sem 2,BSc IT,21,94,2,89,91,Patiala
+S001,Aarav Sharma,Sem 1,BCA,18,92,2,84,88,Amritsar
+S002,Diya Patel,Sem 1,BCA,22,96,1,91,94,Ludhiana
